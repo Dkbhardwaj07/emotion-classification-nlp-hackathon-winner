@@ -14,6 +14,8 @@ Classify text into different emotional categories using NLP techniques.
 ### 📊 Results
 - Achieved **90%+ accuracy**
 - Ranked **1st out of 5000+ participants**
+- ![Uploading image.png…]()
+
 
 ### 🛠️ Tech Stack
 - Python
@@ -30,4 +32,4 @@ python nlp_emotion_analyzer.py
 
 
 
-<img width="706" height="657" alt="image" src="https://github.com/user-attachments/assets/5fd4fdc0-0e75-4f05-85df-36b625672e23" />
+
