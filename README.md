@@ -14,7 +14,8 @@ Classify text into different emotional categories using NLP techniques.
 ### 📊 Results
 - Achieved **90%+ accuracy**
 - Ranked **1st out of 5000+ participants**
-- ![Uploading image.png…]()
+- <img width="706" height="657" alt="image" src="https://github.com/user-attachments/assets/9759006c-f1b0-4f1a-8f80-4a3dc6a37394" />
+
 
 
 ### 🛠️ Tech Stack
