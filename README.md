@@ -27,3 +27,7 @@ python body_performance_classification.py
 python commercial_success_prediction.py
 python gamma_telescope_signal_classifier.py
 python nlp_emotion_analyzer.py
+
+
+
+<img width="706" height="657" alt="image" src="https://github.com/user-attachments/assets/5fd4fdc0-0e75-4f05-85df-36b625672e23" />
